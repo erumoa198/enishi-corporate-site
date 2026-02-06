@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>導入事例・実績 | 株式会社ENISHI</title>
+  <meta name="description" content="株式会社ENISHIの導入事例・実績紹介。オーダースーツ、営業代行、催事販売、食品製造の成功事例をご紹介します。">
+
+  <meta property="og:title" content="導入事例・実績 | 株式会社ENISHI">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Sans+JP:wght@400;500;700;900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Cases Page Premium Styles */
+    .cases-hero {
+      background: linear-gradient(135deg, #1a2332 0%, #0d1520 100%);
+      padding: 140px 0 100px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cases-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(102, 218, 222, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(232, 200, 64, 0.05) 0%, transparent 40%);
+    }
+
+    .cases-hero::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2366dade' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      opacity: 0.5;
+    }
+
+    .cases-hero-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .cases-hero-label {
+      font-family: var(--font-en);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      color: var(--primary);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .cases-hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 300;
+      color: #fff;
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+    }
+
+    .cases-hero-subtitle {
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 40px;
+    }
+
+    .cases-hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      margin-top: 60px;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-family: var(--font-en);
+      font-size: 3rem;
+      font-weight: 600;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.6);
+      margin-top: 8px;
+    }
+
+    /* Case Studies Section */
+    .cases-section {
+      background: #fff;
+      padding: 100px 0;
+    }
+
+    .cases-section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .case-study {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      margin-bottom: 1px;
+      background: #fff;
+      overflow: hidden;
+      min-height: 400px;
+    }
+
+    .case-study:nth-child(even) {
+      direction: rtl;
+    }
+
+    .case-study:nth-child(even) > * {
+      direction: ltr;
+    }
+
+    .case-study-image {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #1a2332 0%, #2d3a4f 100%);
+    }
+
+    .case-study-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+
+    .case-study:hover .case-study-image img {
+      transform: scale(1.05);
+    }
+
+    .case-study-number {
+      position: absolute;
+      top: 30px;
+      left: 30px;
+      font-family: var(--font-en);
+      font-size: 5rem;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.1);
+      line-height: 1;
+      z-index: 1;
+    }
+
+    .case-study:nth-child(even) .case-study-number {
+      left: auto;
+      right: 30px;
+    }
+
+    .case-study-content {
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: #fff;
+      position: relative;
+    }
+
+    .case-study:nth-child(even) .case-study-content {
+      background: var(--bg-light);
+    }
+
+    .case-study-category {
+      font-family: var(--font-en);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: var(--primary-deep);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .case-study-category::before {
+      content: '';
+      width: 30px;
+      height: 1px;
+      background: var(--primary);
+    }
+
+    .case-study-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 20px;
+      color: var(--text-primary);
+    }
+
+    .case-study-desc {
+      font-size: 0.95rem;
+      line-height: 1.9;
+      color: var(--text-secondary);
+      margin-bottom: 30px;
+    }
+
+    .case-study-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .case-tag {
+      font-size: 0.8rem;
+      padding: 6px 14px;
+      background: rgba(102, 218, 222, 0.1);
+      color: var(--primary-deep);
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    /* Testimonials Premium */
+    .testimonials-section {
+      background: linear-gradient(135deg, #1a2332 0%, #0d1520 100%);
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .testimonials-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e8c840' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .testimonials-header {
+      text-align: center;
+      margin-bottom: 60px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .testimonials-header .section-label {
+      color: var(--primary);
+    }
+
+    .testimonials-header .section-title {
+      color: #fff;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .testimonial-premium {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 40px;
+      position: relative;
+    }
+
+    .testimonial-premium::before {
+      content: '"';
+      font-family: var(--font-display);
+      font-size: 6rem;
+      color: var(--primary);
+      opacity: 0.2;
+      position: absolute;
+      top: 20px;
+      left: 30px;
+      line-height: 1;
+    }
+
+    .testimonial-stars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-stars svg {
+      width: 18px;
+      height: 18px;
+      fill: #e8c840;
+    }
+
+    .testimonial-text-premium {
+      font-size: 1rem;
+      line-height: 1.9;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 30px;
+      padding-left: 20px;
+      border-left: 2px solid rgba(102, 218, 222, 0.3);
+    }
+
+    .testimonial-author-premium {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .testimonial-avatar-premium {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-deep) 0%, var(--primary) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-en);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .testimonial-author-name-premium {
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .testimonial-author-role {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* Partners Premium */
+    .partners-section {
+      background: #fff;
+      padding: 80px 0;
+    }
+
+    .partners-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .partners-grid {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .partner-item {
+      padding: 30px 50px;
+      background: var(--bg-light);
+      border-radius: 12px;
+      transition: all 0.3s ease;
+    }
+
+    .partner-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .partner-name {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .partner-more {
+      font-size: 0.9rem;
+      color: var(--text-light);
+      font-style: italic;
+    }
+
+    /* CTA Premium */
+    .cta-premium {
+      background: linear-gradient(135deg, var(--primary-deep) 0%, #1a4a4d 100%);
+      padding: 80px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-premium::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(102, 218, 222, 0.1) 0%, transparent 50%);
+      animation: rotate 20s linear infinite;
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .cta-premium-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-premium h2 {
+      font-size: 2rem;
+      color: #fff;
+      margin-bottom: 16px;
+    }
+
+    .cta-premium p {
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 30px;
+    }
+
+    .cta-premium .btn {
+      background: #fff;
+      color: var(--primary-deep);
+    }
+
+    .cta-premium .btn:hover {
+      background: var(--primary);
+      color: #1a2332;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .case-study {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .case-study:nth-child(even) {
+        direction: ltr;
+      }
+
+      .case-study-image {
+        height: 250px;
+      }
+
+      .case-study-number {
+        font-size: 3rem;
+        top: 20px;
+        left: 20px;
+      }
+
+      .case-study:nth-child(even) .case-study-number {
+        left: 20px;
+        right: auto;
+      }
+
+      .case-study-content {
+        padding: 40px 30px;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cases-hero-stats {
+        flex-direction: column;
+        gap: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo"><img src="images/logo_enishi.JPG" alt="ENISHI" class="header-logo-img"><span class="header-logo-text">ENISHI</span></a>
+      <nav class="nav-desktop">
+        <a href="about.html" class="nav-link">About</a>
+        <a href="service.html" class="nav-link">Service</a>
+        <a href="cases.html" class="nav-link">Cases</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="recruit.html" class="nav-link">Recruit</a>
+        <a href="contact.html" class="nav-cta">お問い合わせ</a>
+      </nav>
+      <button class="menu-toggle" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="nav-mobile-overlay">
+    <nav class="nav-mobile-list">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="service.html" class="nav-link">Service</a>
+      <a href="cases.html" class="nav-link">Cases</a>
+      <a href="news.html" class="nav-link">News</a>
+      <a href="recruit.html" class="nav-link">Recruit</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-mobile-cta"><a href="contact.html" class="btn btn-accent">お問い合わせ</a></div>
+  </div>
+
+  <!-- Hero -->
+  <section class="cases-hero">
+    <div class="container">
+      <div class="cases-hero-content fade-in">
+        <p class="cases-hero-label">Results & Cases</p>
+        <h1 class="cases-hero-title">Our Track Record</h1>
+        <p class="cases-hero-subtitle">実績が証明する、確かな価値を。</p>
+
+        <div class="cases-hero-stats">
+          <div class="stat-item">
+            <div class="stat-number">5+</div>
+            <p class="stat-label">事業領域</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">100+</div>
+            <p class="stat-label">プロジェクト実績</p>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <p class="stat-label">顧客満足度</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">ホーム</a></li>
+        <li>導入事例・実績</li>
+      </ol>
+    </nav>
+  </div>
+
+  <!-- Case Studies -->
+  <section class="cases-section">
+    <div class="container-wide" style="max-width:1600px;margin:0 auto;padding:0;">
+      <div class="cases-section-header fade-in">
+        <span class="section-label" style="justify-content:center;">Case Studies</span>
+        <h2 class="section-title">
+          <span class="en">Featured Projects</span>
+          代表的な事例
+        </h2>
+      </div>
+
+      <!-- Case 1: NERISSMO -->
+      <article class="case-study fade-in">
+        <div class="case-study-image">
+          <span class="case-study-number">01</span>
+          <img src="images/nerissmo_image.png" alt="NERISSMOオーダースーツ">
+        </div>
+        <div class="case-study-content">
+          <p class="case-study-category">NERISSMO / Order Suit</p>
+          <h3 class="case-study-title">大型商業施設でのオーダースーツ専門店展開</h3>
+          <p class="case-study-desc">
+            大型商業施設内にオーダースーツ専門店を出店。一人ひとりに寄り添った丁寧な接客と、
+            高品質な生地・縫製へのこだわりで、リピーターを着実に獲得。
+            来店型ビジネスモデルの確立に成功し、顧客満足度の高い店舗運営を実現しています。
+          </p>
+          <div class="case-study-tags">
+            <span class="case-tag">店舗運営</span>
+            <span class="case-tag">接客販売</span>
+            <span class="case-tag">オーダーメイド</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 2: 催事販売 -->
+      <article class="case-study fade-in">
+        <div class="case-study-image">
+          <span class="case-study-number">02</span>
+          <img src="images/saiji_image.png" alt="催事販売">
+        </div>
+        <div class="case-study-content">
+          <p class="case-study-category">Event Sales</p>
+          <h3 class="case-study-title">百貨店催事でのスイーツ販売イベント企画・運営</h3>
+          <p class="case-study-desc">
+            百貨店の催事スペースでスイーツの販売イベントを企画から運営まで一貫して担当。
+            トレンドを捉えた商品ラインナップと効果的なディスプレイで集客に成功。
+            催事期間中の売上目標を大幅に上回る成果を達成しました。
+          </p>
+          <div class="case-study-tags">
+            <span class="case-tag">催事企画</span>
+            <span class="case-tag">イベント運営</span>
+            <span class="case-tag">販売促進</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 3: 営業代行 -->
+      <article class="case-study fade-in">
+        <div class="case-study-image">
+          <span class="case-study-number">03</span>
+          <img src="images/eigyou_image.png" alt="営業代行">
+        </div>
+        <div class="case-study-content">
+          <p class="case-study-category">Sales Agency</p>
+          <h3 class="case-study-title">クライアント企業の新規顧客開拓支援</h3>
+          <p class="case-study-desc">
+            取引先企業の営業活動を包括的に支援。現場で培った販売ノウハウと行動力を活かし、
+            新規顧客の開拓と既存顧客のフォローアップを一手に担いました。
+            クライアントのビジネス成長に大きく貢献しています。
+          </p>
+          <div class="case-study-tags">
+            <span class="case-tag">新規開拓</span>
+            <span class="case-tag">営業支援</span>
+            <span class="case-tag">BtoB</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 4: 食品製造 -->
+      <article class="case-study fade-in">
+        <div class="case-study-image">
+          <span class="case-study-number">04</span>
+          <img src="images/food_image.png" alt="食品製造">
+        </div>
+        <div class="case-study-content">
+          <p class="case-study-category">Food Manufacturing</p>
+          <h3 class="case-study-title">オリジナルスイーツの企画・製造・販売</h3>
+          <p class="case-study-desc">
+            こだわりの原材料を使用したオリジナルスイーツの企画・製造を展開。
+            催事での販売を通じた市場テストと改良を重ね、
+            お客様に愛される商品の開発に日々取り組んでいます。
+          </p>
+          <div class="case-study-tags">
+            <span class="case-tag">商品開発</span>
+            <span class="case-tag">自社製造</span>
+            <span class="case-tag">スイーツ</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="testimonials-header fade-in">
+        <span class="section-label" style="justify-content:center;">Voice</span>
+        <h2 class="section-title">
+          <span class="en">Client Testimonials</span>
+          お客様の声
+        </h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-premium fade-in">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text-premium">
+            NERISSMOでオーダースーツを作っていただきました。自分の体型にぴったりと合う一着は、
+            着るだけで背筋が伸びる気持ちです。スタッフの方の丁寧な対応と、
+            生地選びから仕上がりまでのこだわりに感動しました。大切な商談の際には必ずこのスーツを着ています。
+          </p>
+          <div class="testimonial-author-premium">
+            <div class="testimonial-avatar-premium">T</div>
+            <div>
+              <p class="testimonial-author-name-premium">T.K 様</p>
+              <p class="testimonial-author-role">経営者 / 30代</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-premium fade-in">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text-premium">
+            催事販売でお世話になりました。企画段階から親身になって相談に乗っていただき、
+            当日の運営もスムーズ。想定以上の売上を達成でき、ENISHIさんの現場力の高さを実感しました。
+            今後も定期的にお願いしたいと考えています。
+          </p>
+          <div class="testimonial-author-premium">
+            <div class="testimonial-avatar-premium">M</div>
+            <div>
+              <p class="testimonial-author-name-premium">M.S 様</p>
+              <p class="testimonial-author-role">食品メーカー担当者</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="partners-section">
+    <div class="container">
+      <div class="partners-header fade-in">
+        <span class="section-label" style="justify-content:center;">Partners</span>
+        <h2 class="section-title">
+          <span class="en">Business Partners</span>
+          主な取引先
+        </h2>
+      </div>
+
+      <div class="partners-grid fade-in">
+        <div class="partner-item">
+          <p class="partner-name">株式会社Few's</p>
+        </div>
+        <div class="partner-item">
+          <p class="partner-name">株式会社Re-mind</p>
+        </div>
+        <div class="partner-item">
+          <p class="partner-more">and more...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-premium">
+    <div class="container">
+      <div class="cta-premium-content fade-in">
+        <h2>お気軽にご相談ください</h2>
+        <p>事業に関するご相談やお見積りなど、まずはお問い合わせください。</p>
+        <a href="contact.html" class="btn">お問い合わせ <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo"><img src="images/logo_enishi.JPG" alt="ENISHI" class="footer-logo-img"><span class="footer-logo-text">ENISHI</span></div>
+          <p class="footer-brand-desc">株式会社ENISHIがあなたの人生のターニングポイント。</p>
+          <div class="footer-social">
+            <a href="https://www.tiktok.com/@enishi202585" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.76a8.28 8.28 0 004.87 1.56V6.88a4.84 4.84 0 01-1.11-.19z"/></svg></a>
+            <a href="https://www.instagram.com/enishi202585/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://lin.ee/haa2pdB" target="_blank" rel="noopener noreferrer" aria-label="LINE"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.271.175-.508.43-.595.066-.022.137-.033.2-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-nav-title">Company</h4>
+          <ul class="footer-nav-list"><li><a href="about.html">企業情報</a></li><li><a href="about.html#message">代表メッセージ</a></li><li><a href="about.html#access">アクセス</a></li></ul>
+        </div>
+        <div>
+          <h4 class="footer-nav-title">Service</h4>
+          <ul class="footer-nav-list"><li><a href="service.html#nerissmo">NERISSMO</a></li><li><a href="service.html#sales">営業代行</a></li><li><a href="service.html#event">催事販売</a></li><li><a href="service.html#food">食品製造</a></li><li><a href="service.html#homuel">ホムエル</a></li></ul>
+        </div>
+        <div>
+          <h4 class="footer-nav-title">Information</h4>
+          <ul class="footer-nav-list"><li><a href="cases.html">導入事例</a></li><li><a href="news.html">ニュース</a></li><li><a href="recruit.html">採用情報</a></li><li><a href="contact.html">お問い合わせ</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; <span class="current-year">2025</span> ENISHI Inc. All Rights Reserved.</p>
+        <div class="footer-legal"><a href="#">プライバシーポリシー</a><a href="#">サイトマップ</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="page-top" aria-label="ページトップへ戻る"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg></button>
+  <script src="js/main.js"></script>
+</body>
+</html>
